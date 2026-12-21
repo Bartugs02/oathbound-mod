@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.4",
+    "version":  "0.1.6",
     "minecraft_version":  "1.21.11",
-    "download_url":  "https://github.com/Bartugs02/oathbound-mod/releases/download/v0.1.4/Oathbound-Mod-0.1.4.jar",
-    "sha256":  "cf9cb8e69254bfd1eb23cec1069513c16f4fde42a2a1001eff440dc6fb28552e",
+    "download_url":  "https://github.com/Bartugs02/oathbound-mod/releases/download/v0.1.6/Oathbound-Mod-0.1.6.jar",
+    "sha256":  "aa2069522750075016fb0ea92fe0822de8c5574b9be417a7549c239636191bb5",
     "notes":  "This is the file the Oathbound mod checks on launch. If the version here is newer than the installed mod, it downloads download_url and checks it against sha256 before swapping it in."
 }
